@@ -1,0 +1,6 @@
+{
+  "name": "Bosco di Ciliegi — Luisa Spagnoli W27 Sell-In / Sell-Out",
+  "description": "Аналитика заказов и продаж Luisa Spagnoli W27 (01.06.2026 – 30.11.2026) по бутикам Bosco di Ciliegi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
